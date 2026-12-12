@@ -1,5 +1,5 @@
 {
-    "query": "Which bridges collapsed while they were still under construction?",
+    "query": "(train OR railway OR rail) AND (crash OR collision OR derailment OR accident) AND (signal OR signalling OR signaling) AND (failure OR malfunction OR error)",
     "fields": "id, title, score",
     "limit": 20,
     "params": {

@@ -1,5 +1,5 @@
 {
-    "query": "Which dams failed and flooded towns or villages downstream?",
+    "query": "bridge AND collapse AND construction",
     "fields": "id, title, score",
     "limit": 20,
     "params": {

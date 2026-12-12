@@ -1,5 +1,5 @@
 {
-    "query": "Which train crashes were caused by signalling failures?",
+    "query": "(train OR railway OR rail) AND (crash OR collision OR derailment OR accident) AND bridge AND (collapse OR failure)",
     "fields": "id, title, score",
     "limit": 20,
     "params": {
