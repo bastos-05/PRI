@@ -344,6 +344,7 @@ services:
       - "8983:8983"
     volumes:
       - solr10-data:/var/solr
+      - ./solr/disaster_synonyms.txt:/var/solr/data/pri/conf/lang/disaster_synonyms.txt:ro
     restart: unless-stopped
     healthcheck:
       test: ["CMD-SHELL", "curl --fail --silent http://localhost:8983/solr/admin/info/system >/dev/null || exit 1"]

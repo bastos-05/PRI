@@ -1,0 +1,28 @@
+train => train, railway, rail
+crash => crash, collision, derailment, accident
+signal => signal, signalling, signaling
+
+collapse => collapse, failure, breakdown
+failure => failure, malfunction, fault, error
+construction => construction, erection
+dam => dam, embankment, levee
+breach => breach, rupture
+
+oil => oil, petroleum
+spill => spill, leakage, leak, discharge
+
+major => major, large, massive, significant, substantial, severe, catastrophic, extensive
+
+flood => flood, flooding, inundation
+downstream => downstream, downriver
+
+settlement => settlement, town, village, community, municipality
+
+death => death, fatality
+injury => injury, wound
+missing => missing, unaccounted for
+
+disaster => disaster, catastrophe, calamity
+damage => damage, destruction
+explosion => explosion, blast
+fire => fire, blaze, conflagration

@@ -15,7 +15,15 @@ except ImportError:
     pytrec_eval = None
 
 RECALL_LEVELS = [f"{r / 10:.2f}" for r in range(11)]
-MEASURES = {"map", "P", "iprec_at_recall", "recip_rank", "Rprec"}
+MEASURES = {
+    "map",
+    "P",
+    "recall_20",
+    "ndcg_cut_10",
+    "iprec_at_recall",
+    "recip_rank",
+    "Rprec",
+}
 
 
 def read_qrels(path):

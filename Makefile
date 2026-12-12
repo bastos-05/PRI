@@ -10,9 +10,7 @@ TOP ?= 20
 STATE ?= .judgments/$(CONFIG)-$(QUERY).json
 
 QUERIES_A ?= solr/eval/config/queries_a
-QUERIES_B_INITIAL ?= solr/eval/config/queries_b_initial
-QUERIES_B_FINAL ?= solr/eval/config/queries_b_final
-QUERIES_B_AND ?= $(QUERIES_B_FINAL)/q05and.json
+QUERIES_B ?= solr/eval/config/queries_b
 
 .PHONY: solr-judge
 
@@ -80,13 +78,10 @@ solr-stop:
 
 solr-judge: venv
 	@case "$(CONFIG)" in \
-		all)       set -- --run "A=$(QUERIES_A)" --run "B_inicial=$(QUERIES_B_INITIAL)" --run "B_final=$(QUERIES_B_FINAL)" ;; \
-		a)         set -- --run "A=$(QUERIES_A)" ;; \
-		b-inicial) set -- --run "B_inicial=$(QUERIES_B_INITIAL)" ;; \
-		b-final)   set -- --run "B_final=$(QUERIES_B_FINAL)" ;; \
-		b-and)       set -- --run "B_AND=$(QUERIES_B_AND)" ;; \
-		b-compare)   set -- --run "B_final=$(QUERIES_B_FINAL)/0005.json" --run "B_AND=$(QUERIES_B_AND)" ;; \
-		*)         echo "CONFIG inválida. Usa all, a, b-inicial, b-and, b-compare ou b-final." >&2; exit 2 ;; \
+		all) set -- --run "A=$(QUERIES_A)" --run "B=$(QUERIES_B)" ;; \
+		a)   set -- --run "A=$(QUERIES_A)" ;; \
+		b)   set -- --run "B=$(QUERIES_B)" ;; \
+		*)   echo "Invalid CONFIG. Use all, a or b." >&2; exit 2 ;; \
 	esac; \
 	if [ -f "$(STATE)" ]; then \
 		"$(PYTHON)" "$(JUDGE_SCRIPT)" --state "$(STATE)"; \

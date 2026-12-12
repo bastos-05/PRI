@@ -35,6 +35,9 @@ def fetch_solr_results(query_file, solr_uri, collection):
     try:
         # Send the POST request to Solr
         response = requests.post(uri, json=query_params)
+        if not response.ok:
+            print(response.text)
+
         response.raise_for_status()  # Raise error if the request failed
     except requests.RequestException as e:
         print(f"Error querying Solr: {e}")
