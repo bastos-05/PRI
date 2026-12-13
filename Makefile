@@ -69,6 +69,7 @@ solr-schema: solr-up venv
 
 solr-load: solr-schema venv
 	$(PYTHON) solr/load_documents.py "$(DATA)"
+	$(PYTHON) solr/load_embeddings.py --all
 
 solr-queries: solr-up venv
 	$(PYTHON) solr/run_queries.py "$(ROWS)"

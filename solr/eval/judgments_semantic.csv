@@ -1,0 +1,301 @@
+query,config,title,relevance,rank,doc_id
+q01,A,Honeymoon Bridge (Niagara Falls),0,1,11688864
+q01,A,Ludendorff Bridge,0,2,1902275
+q01,A,Heron Road Workers Memorial Bridge,1,3,2827169
+q01,A,Te Rata Bridge,0,4,1962551
+q01,A,King Alexander Bridge,0,5,55555129
+q01,A,Plaka Bridge,1,6,45273420
+q01,A,Randklev Bridge,0,7,76685364
+q01,A,Greenfield Bridge,0,8,48941348
+q01,A,Forest Hills disaster,0,9,22468208
+q01,A,Structural integrity and failure,0,10,36337411
+q01,A,Beeson Covered Bridge,0,11,13189175
+q01,A,Quebec Bridge,1,12,514037
+q01,A,I-5 Skagit River bridge collapse,0,13,39471568
+q01,A,Tretten Bridge,0,14,71763899
+q01,A,Bridge strike,0,15,68614902
+q01,A,Wabash Bridge (Pittsburgh),1,16,13695229
+q01,A,Broughton Suspension Bridge,0,17,19662104
+q01,A,"Wabash Bridge (St. Charles, Missouri)",1,18,7055723
+q01,A,2025 Russia bridge collapses,0,19,80108500
+q01,A,Almö Bridge,0,20,7324479
+q01,B,Yekaterinburg bridge collapse,1,1,7346339
+q01,B,2016 Kolkata flyover collapse,1,2,50005511
+q01,B,Four Bears Bridge,1,3,3003186
+q01,B,Plaka Bridge,1,4,45273420
+q01,B,"Wabash Bridge (St. Charles, Missouri)",1,5,7055723
+q01,B,Kutai Kartanegara Bridge,0,6,33891846
+q01,B,Nettelhorsterbrug,1,7,76153614
+q01,B,Collapse of Cần Thơ Bridge,1,8,13454223
+q01,B,I-35W Mississippi River bridge,0,9,5282137
+q01,B,Seongsu Bridge disaster,0,10,73065568
+q01,B,2018 Kolkata bridge collapse,1,11,58400214
+q01,B,2023 Espoo bridge collapse,0,12,73776637
+q01,B,Ironworkers Memorial Second Narrows Crossing,1,13,654686
+q01,B,Nanfang'ao Bridge,0,14,61929844
+q01,B,Mizoram bridge collapse,1,15,74656065
+q01,B,Tretten Bridge,0,16,71763899
+q01,B,Mandovi bridge collapse,0,17,80153235
+q01,B,Koror–Babeldaob Bridge,0,18,4938038
+q01,B,Caprigliola bridge collapse,0,19,63610455
+q01,B,Gambhira Bridge collapse,0,20,80400548
+q02,A,Welwyn Garden City rail crashes,1,1,5564325
+q02,A,Ladbroke Grove rail crash,1,2,354094
+q02,A,Qalyoub train collision,1,3,6601875
+q02,A,Joo Koon train collision,1,4,55817544
+q02,A,Sutton Coldfield rail crash,0,5,1838938
+q02,A,Weedon rail crashes,0,6,23424132
+q02,A,2018 Yilan train derailment,1,7,58838998
+q02,A,List of rail accidents in the United Kingdom,1,8,917404
+q02,A,Turenki rail accident,1,9,70013605
+q02,A,List of rail accidents (1940–1949),1,10,32529572
+q02,A,Charing Cross (Northern line) tube crash,1,11,8673416
+q02,A,Dagenham East rail crash,0,12,5464369
+q02,A,Spa Road Junction rail crash,0,13,6503721
+q02,A,Darlington rail crash,0,14,5440698
+q02,A,Colwich railway accident,1,15,1191215
+q02,A,List of rail accidents in South Korea,1,16,83300444
+q02,A,Livraga derailment,1,17,63038733
+q02,A,Clapham Junction rail crash,1,18,1182080
+q02,A,Wallan derailment,1,19,63163128
+q02,A,Halle train collision,0,20,26205475
+q02,B,Turenki rail accident,1,1,70013605
+q02,B,List of rail accidents in the United Kingdom,1,2,917404
+q02,B,Newport rail accident,1,3,28823479
+q02,B,Castlecary rail accidents,1,4,4799845
+q02,B,1947 Doncaster rail crash,1,5,53777385
+q02,B,Welwyn Tunnel rail crash,1,6,38909412
+q02,B,Kentish Town rail accident,1,7,12105234
+q02,B,South Croydon rail crash,1,8,5440507
+q02,B,Welwyn Garden City rail crash (1935),0,9,67670618
+q02,B,Severn Tunnel rail accident,1,10,4983540
+q02,B,Wrawby Junction rail crash,1,11,16909192
+q02,B,Hull Paragon rail accident,1,12,24717432
+q02,B,Spa Road Junction rail crash,0,13,6503721
+q02,B,1890 Norton Fitzwarren rail crash,1,14,12105201
+q02,B,2024 West Bengal train collision,1,15,77169285
+q02,B,1944 Ilford rail crash,0,16,32150837
+q02,B,Bo'ness Junction rail crash,1,17,24612233
+q02,B,Clayton Tunnel rail crash,1,18,3931688
+q02,B,Winwick rail crash,1,19,3572366
+q02,B,2023 Dhaka rail collision,1,20,76040656
+q03,A,Tanio oil spill,1,1,41672392
+q03,A,1997 Guanabara Bay oil spill,1,2,36053950
+q03,A,Exxon Valdez oil spill,1,3,10243
+q03,A,1980 Moradabad riots,0,4,39030239
+q03,A,Line 3 oil spill,1,5,67834629
+q03,A,Wisconsin butter fire,0,6,74963553
+q03,A,Castillo de Bellver oil spill,1,7,43583260
+q03,A,Gulf War oil spill,1,8,1530406
+q03,A,Karlino oil eruption,1,9,34106536
+q03,A,"1995 Palo Verde, Arizona, derailment",0,10,1976786
+q03,A,Machuca Massacre,0,11,57884219
+q03,A,Football Lovers' Day,0,12,59874539
+q03,A,Assassination of Juvénal Habyarimana and Cyprien Ntaryamira,0,13,11639523
+q03,A,1980 Soviet nuclear tests,0,14,41397004
+q03,A,Buttevant Rail Disaster,0,15,8876365
+q03,A,Khobar Towers bombing,0,16,349790
+q03,A,Wrawby Junction rail crash,0,17,16909192
+q03,A,Japan Air Lines Flight 792,0,18,74512347
+q03,A,1980 Miami riots,0,19,3876676
+q03,A,1998 Esso Longford fire,0,20,2941671
+q03,B,Line 3 oil spill,1,1,67834629
+q03,B,Tanio oil spill,1,2,41672392
+q03,B,1997 Guanabara Bay oil spill,1,3,36053950
+q03,B,Gulf War oil spill,1,4,1530406
+q03,B,Exxon Valdez oil spill,1,5,10243
+q03,B,Kuwaiti oil fires,1,6,17448
+q03,B,China Southwest Airlines Flight 4146,0,7,36675722
+q03,B,Clementi rail accident,0,8,55792709
+q03,B,Castillo de Bellver oil spill,1,9,43583260
+q03,B,1980 Riohacha TAC Caravelle crash,0,10,74925190
+q03,B,Humberto Vidal explosion,0,11,2310619
+q03,B,White Earthquake,0,12,28362686
+q03,B,Wisconsin butter fire,0,13,74963553
+q03,B,1986 British International Helicopters Chinook crash,0,14,15612285
+q03,B,1992 Gimli DHC-4 Caribou crash,0,15,79101274
+q03,B,Petrobras 36,1,16,1898867
+q03,B,Yaoundé train explosion,0,17,4848748
+q03,B,Sinking of MS Estonia,0,18,68171343
+q03,B,Japan Air Lines Flight 792,0,19,74512347
+q03,B,San Bernardino train disaster,0,20,5769634
+q04,A,Dam failure,1,1,12569240
+q04,A,Storm Daniel,1,2,74770551
+q04,A,1938 Yellow River flood,1,3,2954351
+q04,A,1975 Banqiao Dam failure,1,4,63478112
+q04,A,"Mill River (Northampton, Massachusetts)",1,5,3642584
+q04,A,Levee breach,1,6,2597726
+q04,A,Boga and Tchabi massacres,0,7,77906687
+q04,A,Merriespruit tailings dam disaster,1,8,21117551
+q04,A,Tailings dam failure,1,9,59876694
+q04,A,Peruća Lake,0,10,21566237
+q04,A,Johnstown flood of 1977,1,11,48985960
+q04,A,Tiware dam failure,1,12,61201338
+q04,A,Bombardment of Yarmouth and Lowestoft,0,13,13539437
+q04,A,Hauser Dam,1,14,27713329
+q04,A,Patel Dam failure,1,15,57384236
+q04,A,2018 Laos dam collapse,1,16,57979894
+q04,A,Shadi Kaur Dam,1,17,1496976
+q04,A,"Ōkuma, Fukushima",0,18,877632
+q04,A,Obed Mountain coal mine spill,0,19,49382777
+q04,A,Gillespie Dam,0,20,17762793
+q04,B,1979 Machchhu dam failure,1,1,7559212
+q04,B,Levee breach,1,2,2597726
+q04,B,Dam failure,1,3,12569240
+q04,B,Kyzyl-Agash Dam failure,1,4,26563338
+q04,B,Tailings dam failure,1,5,59876694
+q04,B,List of gold mining disasters,1,6,43644671
+q04,B,1971 Certej dam failure,1,7,40416273
+q04,B,Logone River,1,8,2140740
+q04,B,1975 Banqiao Dam failure,1,9,63478112
+q04,B,Gleno Dam,1,10,31140468
+q04,B,Fujinuma Dam,1,11,31189648
+q04,B,Buffalo Creek flood,1,12,1805595
+q04,B,Baldwin Hills Dam disaster,1,13,4039699
+q04,B,1958 Mailuu-Suu tailings dam failure,1,14,56168286
+q04,B,Patel Dam failure,1,15,57384236
+q04,B,1965 La Ligua earthquake,1,16,66026088
+q04,B,Lawn Lake Dam,1,17,1852063
+q04,B,Austin Dam failure (Pennsylvania),1,18,1975880
+q04,B,2018 Laos dam collapse,1,19,57979894
+q04,B,Ka Loko Reservoir,1,20,4402630
+q05,A,Kadalundi train derailment,1,1,4780614
+q05,A,List of rail accidents (1920–1929),1,2,57276841
+q05,A,Valigonda rail accident,1,3,4778609
+q05,A,Railway accidents in Vietnam,1,4,28280184
+q05,A,South Croydon rail crash,0,5,5440507
+q05,A,List of rail accidents (1940–1949),1,6,32529572
+q05,A,Custer Creek train wreck,1,7,27891488
+q05,A,Rail sabotage,0,8,53841958
+q05,A,List of rail accidents (1950–1959),1,9,8226511
+q05,A,List of rail accidents in Romania,1,10,84194586
+q05,A,Warangal train crash,0,11,4798132
+q05,A,List of traffic collisions (before 2000),0,12,1808559
+q05,A,List of rail accidents (1910–1919),1,13,57276861
+q05,A,Weedon rail crashes,0,14,23424132
+q05,A,List of rail accidents (1930–1939),1,15,70854090
+q05,A,List of Russian rail accidents,1,16,3718130
+q05,A,Gerogery level crossing accident,0,17,1681146
+q05,A,List of rail accidents in Turkey,1,18,44507154
+q05,A,List of rail accidents in South Korea,0,19,83300444
+q05,A,List of rail accidents in the United Kingdom,1,20,917404
+q05,B,List of rail accidents in the United Kingdom,1,1,917404
+q05,B,List of Russian rail accidents,1,2,3718130
+q05,B,Railway accidents in Vietnam,1,3,28280184
+q05,B,List of rail accidents in Turkey,1,4,44507154
+q05,B,List of rail accidents (before 1880),1,5,4812799
+q05,B,List of rail accidents in Romania,1,6,84194586
+q05,B,List of Washington state bridge failures,0,7,45309097
+q05,B,List of disasters in Spain by death toll,0,8,79580806
+q05,B,List of rail accidents (1950–1959),1,9,8226511
+q05,B,Lewisham rail crash,0,10,4554453
+q05,B,List of disasters in France by death toll,1,11,80147040
+q05,B,List of Czech rail accidents,1,12,46254612
+q05,B,List of railway accidents and incidents in Pakistan,1,13,78337331
+q05,B,List of rail accidents (1890–1899),1,14,56942807
+q05,B,List of rail accidents (1910–1919),1,15,57276861
+q05,B,2016 Eséka train derailment,1,16,52061142
+q05,B,List of railway accidents and incidents in India,1,17,11357029
+q05,B,Forensic engineering,1,18,69817
+q05,B,Bull bridge accident,1,19,10582821
+q05,B,List of rail accidents (1990–1999),0,20,31417932
+q01,C,List of building and structure collapses,1,1,22615157
+q01,C,Mandovi bridge collapse,0,2,80153235
+q01,C,Allen Street Bridge disaster,0,3,45111150
+q01,C,Collapse of Jiujiang Bridge,0,4,11822477
+q01,C,Chirajara bridge collapse,1,5,56318208
+q01,C,Structural integrity and failure,0,6,36337411
+q01,C,Huasco Bridge,1,7,81235631
+q01,C,Silver Bridge,0,8,23804840
+q01,C,Tretten Bridge,0,9,71763899
+q01,C,Nettelhorsterbrug,1,10,76153614
+q01,C,Angers Bridge,0,11,8461386
+q01,C,Greenfield Bridge,0,12,48941348
+q01,C,Tacoma Narrows Bridge (1940),0,13,301135
+q01,C,Koror–Babeldaob Bridge,0,14,4938038
+q01,C,Engineering failures in the U.S.,0,15,77739515
+q01,C,Yekaterinburg bridge collapse,1,16,7346339
+q01,C,Building collapse,0,17,34026038
+q01,C,Almö Bridge,0,18,7324479
+q01,C,Egyptian Bridge,0,19,3710043
+q01,C,1916 Quebec Bridge collapse,1,20,74314415
+q02,C,List of rail accidents (1950–1959),1,1,8226511
+q02,C,List of rail accidents (1920–1929),1,2,57276841
+q02,C,List of rail accidents (2000–2009),1,3,588689
+q02,C,List of rail accidents (1960–1969),1,4,31466040
+q02,C,List of rail accidents (1940–1949),1,5,32529572
+q02,C,List of rail accidents in the United Kingdom,1,6,917404
+q02,C,List of rail accidents (1990–1999),1,7,31417932
+q02,C,List of rail accidents (1980–1989),1,8,31465743
+q02,C,List of rail accidents (1930–1939),1,9,70854090
+q02,C,List of rail accidents (1910–1919),1,10,57276861
+q02,C,List of rail accidents (1970–1979),1,11,31465993
+q02,C,List of rail accidents (2010–2019),1,12,25498612
+q02,C,List of rail accidents (2020–present),1,13,62723109
+q02,C,List of rail accidents (1900–1909),1,14,30987429
+q02,C,Midland train crash,0,15,37667417
+q02,C,List of German rail accidents,1,16,44815778
+q02,C,1984 Eccles rail crash,0,17,11060805
+q02,C,List of rail accidents (1890–1899),1,18,56942807
+q02,C,Clapham Junction rail crash,1,19,1182080
+q02,C,List of rail accidents in the Netherlands,0,20,51629566
+q03,C,Gulf War oil spill,1,1,1530406
+q03,C,Tanio oil spill,1,2,41672392
+q03,C,Exxon Valdez oil spill,1,3,10243
+q03,C,1997 Guanabara Bay oil spill,1,4,36053950
+q03,C,Castillo de Bellver oil spill,1,5,43583260
+q03,C,Line 3 oil spill,1,6,67834629
+q03,C,Karlino oil eruption,1,7,34106536
+q03,C,Kuwaiti oil fires,1,8,17448
+q03,C,1990 Bangkok gas explosion,0,9,48760683
+q03,C,Tanker war,0,10,2234483
+q03,C,Sandoz chemical spill,0,11,28107927
+q03,C,Yaoundé train explosion,0,12,4848748
+q03,C,East Boston gas surge,0,13,4598750
+q03,C,1984 Romeoville petroleum refinery disaster,0,14,39082077
+q03,C,2000 Phillips explosion,0,15,14631586
+q03,C,Phillips disaster of 1989,0,16,14557626
+q03,C,1990 ARCO explosion,0,17,69816008
+q03,C,List of shipwrecks in 1980,0,18,4816554
+q03,C,Sinking of the Masada,0,19,83444542
+q03,C,1985 Karlskoga gas leak,0,20,72557046
+q04,C,Dam failure,1,1,12569240
+q04,C,List of dam failures,0,2,23420308
+q04,C,Tiware dam failure,1,3,61201338
+q04,C,1975 Banqiao Dam failure,1,4,63478112
+q04,C,Tailings dam failure,1,5,59876694
+q04,C,Situ Gintung,1,6,22160181
+q04,C,1979 Machchhu dam failure,1,7,7559212
+q04,C,Malpasset Dam,1,8,2655504
+q04,C,Gleno Dam,1,9,31140468
+q04,C,Broken Down Dam,1,10,53599509
+q04,C,Arbaat Dam collapse,1,11,77723568
+q04,C,Delhi Dam,1,12,28142863
+q04,C,Zeyzoun Dam,1,13,34889745
+q04,C,Desná Dam,1,14,73801814
+q04,C,Gusau Dam,1,15,8458400
+q04,C,Dolgarrog dam disaster,0,16,82910257
+q04,C,Fujinuma Dam,1,17,31189648
+q04,C,2018 Laos dam collapse,1,18,57979894
+q04,C,Gohna Lake dam-burst,1,19,41674577
+q04,C,Kantale Dam,1,20,41931638
+q05,C,List of rail accidents (1950–1959),1,1,8226511
+q05,C,List of rail accidents (1920–1929),1,2,57276841
+q05,C,List of rail accidents (1910–1919),1,3,57276861
+q05,C,List of rail accidents (2000–2009),1,4,588689
+q05,C,List of rail accidents (1890–1899),1,5,56942807
+q05,C,List of rail accidents (1980–1989),1,6,31465743
+q05,C,List of rail accidents (1960–1969),0,7,31466040
+q05,C,List of rail accidents (1880–1889),1,8,38118755
+q05,C,Lewisham rail crash,0,9,4554453
+q05,C,List of rail accidents (1940–1949),1,10,32529572
+q05,C,List of rail accidents (1900–1909),1,11,30987429
+q05,C,List of rail accidents in the United Kingdom,1,12,917404
+q05,C,List of rail accidents (1930–1939),1,13,70854090
+q05,C,List of rail accidents (1990–1999),0,14,31417932
+q05,C,List of rail accidents in Spain,1,15,40061001
+q05,C,List of rail accidents (2020–present),1,16,62723109
+q05,C,List of rail accidents (1970–1979),1,17,31465993
+q05,C,Glanrhyd Bridge collapse,1,18,4051843
+q05,C,List of rail accidents (2010–2019),1,19,25498612
+q05,C,List of German rail accidents,0,20,44815778

@@ -1,0 +1,68 @@
+query,doc_id,title,relevance,lexical_rank,D1_rank,D2_rank,D3_rank
+q01,18973050,Gasconade Bridge train disaster,,42,19,,
+q01,20955966,Schoharie Creek Bridge collapse,,29,14,13,8
+q01,22141996,Maccabiah bridge collapse,,53,7,,
+q01,43210497,Belo Horizonte overpass collapse,,64,8,,
+q01,56848619,Florida International University pedestrian bridge collapse,,26,1,1,1
+q01,59628327,Yarmouth suspension bridge,,73,17,,
+q01,71753111,Loddon Viaduct collapse,,39,3,5,
+q01,75650629,2018 Varanasi flyover collapse,,47,9,,
+q01,76445321,Francis Scott Key Bridge collapse,,38,,,16
+q01,77721149,1972 Sidney Lanier Bridge collapse,,58,,14,
+q02,1185101,Southall rail crash,,42,14,14,20
+q02,1810085,1940 Norton Fitzwarren rail crash,,86,15,,
+q02,24724718,Kirtlebridge rail crash,,85,7,,
+q02,26268208,Marden rail crash,,99,,15,5
+q02,28118078,1958 Rio de Janeiro train crash,,29,17,,
+q02,32508671,Wenzhou train collision,,44,16,16,4
+q02,42662248,Ursus rail crash,,28,,9,
+q02,43365707,List of accidents on British Rail,,70,,,15
+q02,4554453,Lewisham rail crash,,50,20,,
+q02,4776817,Gaisal train collision,,43,8,,16
+q02,4816049,Dete train crash,,33,4,13,
+q02,49371774,Bad Aibling rail accident,,62,,2,18
+q02,5158474,Bourne End rail crash,,88,3,11,
+q02,6756724,Barnes rail crash,,21,2,10,
+q02,69162351,2021 Salisbury rail crash,,57,,5,
+q02,73943664,2023 Odisha train collision,,63,,4,7
+q02,7528084,List of London Underground accidents,,35,,17,13
+q02,8875357,Seer Green rail crash,,31,,20,
+q03,17037703,San Juanico disaster,,29,16,,
+q03,2473996,Ufa train disaster,,27,,,18
+q03,38676730,Olympic pipeline explosion,,25,14,10,10
+q03,47537885,1983 Newark explosion,,34,9,16,15
+q03,53182880,Stena Seaspread diving accident,,33,17,,
+q03,612757,Piper Alpha,,23,13,11,9
+q03,6166627,Louisville sewer explosions,,24,15,,20
+q04,1422503,South Fork Dam,,44,13,,15
+q04,15306830,1972 Black Hills flood,,37,,8,
+q04,2488575,Camará Dam,,96,10,,8
+q04,28001066,Laurel Run Dam,,22,3,15,12
+q04,34883064,Köprü Dam,,24,6,,
+q04,38496244,Engineering disasters,,39,,19,
+q04,390144,Teton Dam,,46,,5,5
+q04,425061,St. Francis Dam,,76,20,13,16
+q04,454915,Johnstown Flood,,57,11,,19
+q04,48475234,Mariana dam disaster,,34,2,4,20
+q04,56828920,Wixom Lake,,48,,16,
+q04,60262322,Spencer Dam,,33,16,,
+q04,73970642,Destruction of the Kakhovka Dam,,62,,9,10
+q04,74844085,Derna dam collapses,,28,9,,
+q04,80783048,Sanford Dam (Michigan),,41,,10,
+q05,1121527,Ashtabula River railroad disaster,,57,1,5,4
+q05,13064,Granville rail disaster,,43,11,,
+q05,13707224,Lytham rail crash,,64,10,,
+q05,150183,Eschede train disaster,,51,12,6,2
+q05,18973050,Gasconade Bridge train disaster,,58,8,,
+q05,1968569,I-40 bridge disaster,,33,15,13,
+q05,308844,Tangiwai disaster,,74,7,20,
+q05,4203128,Norwood Junction rail accident,,100,9,,
+q05,4665694,Wootton bridge collapse,,25,3,2,5
+q05,4793024,Karanjadi train crash,,49,17,,
+q05,4843751,Tay Bridge disaster,,63,13,10,17
+q05,53777385,1947 Doncaster rail crash,,40,16,,
+q05,7346339,Yekaterinburg bridge collapse,,84,4,14,
+q05,74610961,1956 Mahbubnagar train accident,,95,14,,15
+q05,80108500,2025 Russia bridge collapses,,88,5,1,1
+q05,80986855,Alabern bridge disaster,,26,6,19,10
+q05,8720163,Inverythan rail accident,,87,18,,

@@ -32,6 +32,12 @@
           {"class": "solr.PorterStemFilterFactory"}
         ]
       }
+    },
+    {
+      "name": "embedding_vector",
+      "class": "solr.DenseVectorField",
+      "vectorDimension": 384,
+      "similarityFunction": "cosine"
     }
   ],
   "add-field": [
@@ -59,7 +65,8 @@
     {"name": "injured_text", "type": "text_general", "stored": true, "indexed": true, "multiValued": true},
     {"name": "missing_text", "type": "text_general", "stored": true, "indexed": true, "multiValued": true},
     {"name": "casualties", "type": "text_general", "stored": true, "indexed": true, "multiValued": true},
-    {"name": "damages", "type": "text_general", "stored": true, "indexed": true, "multiValued": true}
+    {"name": "damages", "type": "text_general", "stored": true, "indexed": true, "multiValued": true},
+    {"name": "embedding", "type": "embedding_vector", "indexed": true, "stored": true, "multiValued": false}
   ],
   "add-copy-field": [
     {"source": "title", "dest": "title_en"},

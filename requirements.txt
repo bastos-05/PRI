@@ -3,3 +3,4 @@ numpy
 sentence_transformers
 scikit-image
 mwparserfromhell
+sentence-transformers
