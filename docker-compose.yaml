@@ -352,7 +352,49 @@ services:
       timeout: 5s
       retries: 10
       start_period: 30s
-    
+
+  search-api:
+    build:
+      context: .
+      dockerfile: interface/backend/Dockerfile
+    profiles:
+      - interface
+    environment:
+      SOLR_URL: http://solr:8983/solr/pri
+      MODEL_DEVICE: cpu
+      DENSE_MODEL: /app/models/all-MiniLM-L6-v2
+      HF_HOME: /cache/huggingface
+    volumes:
+      - ./models:/app/models:ro
+      - huggingface-cache:/cache/huggingface
+    depends_on:
+      solr:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=5)"
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    restart: unless-stopped
+
+  search-frontend:
+    build:
+      context: ./interface/frontend
+    profiles:
+      - interface
+    ports:
+      - "3000:80"
+    depends_on:
+      search-api:
+        condition: service_healthy
+    restart: unless-stopped
+
 volumes:
   postgres-db-volume:
   solr10-data:
+  huggingface-cache:

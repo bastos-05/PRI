@@ -33,6 +33,13 @@ help:
 	  'make solr-queries  Start Solr and run example queries (ROWS=10)' \
 	  'make solr-stop     Stop only Solr, preserving its index' \
 	  'make solr-judge    Open relevance judging (QUERY=all CONFIG=all TOP=20)' \
+	  'make interface         Build and start the search interface' \
+	  'make interface-up      Start the search interface' \
+	  'make interface-build   Build search interface images' \
+	  'make interface-stop    Stop the search interface' \
+	  'make interface-down    Remove search interface containers' \
+	  'make interface-logs    Follow search interface logs' \
+	  'make interface-restart Restart the search interface'
 
 venv:
 	@test -x "$(VENV)/bin/python" || python3 -m venv "$(VENV)"
@@ -45,17 +52,16 @@ up:
 	$(COMPOSE) up -d --build
 
 stop:
-	$(COMPOSE) stop
+	$(COMPOSE) --profile interface stop
 
 down:
-	$(COMPOSE) down
+	$(COMPOSE) --profile interface down
 
 ps:
-	$(COMPOSE) ps
+	$(COMPOSE) --profile interface ps
 
 logs:
-	$(COMPOSE) logs --tail=100 -f
-
+	$(COMPOSE) --profile interface logs --tail=100 -f
 solr: solr-load
 
 solr-clear:
@@ -91,3 +97,26 @@ solr-judge: venv
 		if [ "$(QUERY)" != "all" ]; then set -- "$$@" --query "$(QUERY)"; fi; \
 		"$(PYTHON)" "$(JUDGE_SCRIPT)" "$$@" --top "$(TOP)" --state "$(STATE)"; \
 	fi
+
+.PHONY: interface interface-up interface-build interface-stop \
+        interface-down interface-logs interface-restart
+
+interface: interface-up
+
+interface-up:
+	$(COMPOSE) --profile interface up -d --build --wait search-frontend search-api
+
+interface-build:
+	$(COMPOSE) --profile interface build search-frontend search-api
+
+interface-stop:
+	$(COMPOSE) --profile interface stop search-frontend search-api
+
+interface-down: interface-stop
+	$(COMPOSE) --profile interface rm -f search-frontend search-api
+
+interface-logs:
+	$(COMPOSE) --profile interface logs --tail=100 -f search-frontend search-api
+
+interface-restart:
+	$(COMPOSE) --profile interface restart search-api search-frontend

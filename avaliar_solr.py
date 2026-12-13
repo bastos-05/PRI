@@ -150,7 +150,7 @@ def handler_for(session, state):
 <title>Avaliação Solr</title><style>{STYLE}</style>
 <header><h1>Avaliação Solr</h1><p class="status">{len(labels)} / {len(order)} pares
 avaliados · artigo {i+1} de {len(order)} · {status}</p>
-<p><strong>{esc(doc['query'].upper())}</strong> — {esc(question)}</p>
+<p><strong>{esc(doc['query'].upper())}</strong> - {esc(question)}</p>
 <form class="bar" action="/judge" method="post">
 <input type="hidden" name="i" value="{i}"><input type="hidden" name="token" value="{token}">
 <button id="label0" name="label" value="0" class="{'selected' if current == 0 else ''}">0 · Não relevante</button>

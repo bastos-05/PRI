@@ -1,0 +1,12 @@
+.git
+.venv
+.judgments
+**/__pycache__
+**/node_modules
+**/dist
+**/*.pyc
+logs/
+data/
+models/
+**/*.zip
+.env
