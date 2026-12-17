@@ -45,3 +45,4 @@ except requests.HTTPError as error:
     print(error.response.text)
     raise
 print("Applied:", {k: [x.get("name") or x.get("source") for x in v] for k, v in commands.items()})
+

@@ -20,10 +20,8 @@
         ]
       },
       "queryAnalyzer": {
-      "tokenizer": {
-        "class": "solr.StandardTokenizerFactory"
-      },
-      "filters": [
+        "tokenizer": {"class": "solr.StandardTokenizerFactory"},
+        "filters": [
           {"class": "solr.EnglishPossessiveFilterFactory"},
           {"class": "solr.SynonymGraphFilterFactory", "synonyms": "lang/disaster_synonyms.txt", "ignoreCase": true, "expand": true},
           {"class": "solr.ASCIIFoldingFilterFactory", "preserveOriginal": true},

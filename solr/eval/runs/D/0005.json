@@ -1,0 +1,142 @@
+[
+  {
+    "id": "917404",
+    "title": "List of rail accidents in the United Kingdom",
+    "score": 0.030886196246139225,
+    "rank_lexical": 1,
+    "rank_dense": 9
+  },
+  {
+    "id": "44507154",
+    "title": "List of rail accidents in Turkey",
+    "score": 0.027820121951219513,
+    "rank_lexical": 4,
+    "rank_dense": 22
+  },
+  {
+    "id": "31417932",
+    "title": "List of rail accidents (1990–1999)",
+    "score": 0.027651515151515153,
+    "rank_lexical": 20,
+    "rank_dense": 6
+  },
+  {
+    "id": "4665694",
+    "title": "Wootton bridge collapse",
+    "score": 0.027637721755368813,
+    "rank_lexical": 25,
+    "rank_dense": 3
+  },
+  {
+    "id": "10582821",
+    "title": "Bull bridge accident",
+    "score": 0.02694394213381555,
+    "rank_lexical": 19,
+    "rank_dense": 10
+  },
+  {
+    "id": "42530769",
+    "title": "List of American railroad accidents",
+    "score": 0.02582908163265306,
+    "rank_lexical": 38,
+    "rank_dense": 4
+  },
+  {
+    "id": "80986855",
+    "title": "Alabern bridge disaster",
+    "score": 0.024448419797257006,
+    "rank_lexical": 26,
+    "rank_dense": 18
+  },
+  {
+    "id": "44815778",
+    "title": "List of German rail accidents",
+    "score": 0.024250440917107582,
+    "rank_lexical": 24,
+    "rank_dense": 21
+  },
+  {
+    "id": "31465993",
+    "title": "List of rail accidents (1970–1979)",
+    "score": 0.022857889237199582,
+    "rank_lexical": 28,
+    "rank_dense": 27
+  },
+  {
+    "id": "3831299",
+    "title": "Dee Bridge disaster",
+    "score": 0.02128623188405797,
+    "rank_lexical": 32,
+    "rank_dense": 36
+  },
+  {
+    "id": "66076994",
+    "title": "List of rail accidents in Canada",
+    "score": 0.021212121212121213,
+    "rank_lexical": 30,
+    "rank_dense": 39
+  },
+  {
+    "id": "40061001",
+    "title": "List of rail accidents in Spain",
+    "score": 0.018608274190756446,
+    "rank_lexical": 46,
+    "rank_dense": 49
+  },
+  {
+    "id": "81313064",
+    "title": "1858 Utica train wreck",
+    "score": 0.01639344262295082,
+    "rank_lexical": null,
+    "rank_dense": 1
+  },
+  {
+    "id": "3718130",
+    "title": "List of Russian rail accidents",
+    "score": 0.016129032258064516,
+    "rank_lexical": 2,
+    "rank_dense": null
+  },
+  {
+    "id": "8720163",
+    "title": "Inverythan rail accident",
+    "score": 0.016129032258064516,
+    "rank_lexical": null,
+    "rank_dense": 2
+  },
+  {
+    "id": "28280184",
+    "title": "Railway accidents in Vietnam",
+    "score": 0.015873015873015872,
+    "rank_lexical": 3,
+    "rank_dense": null
+  },
+  {
+    "id": "4812799",
+    "title": "List of rail accidents (before 1880)",
+    "score": 0.015384615384615385,
+    "rank_lexical": 5,
+    "rank_dense": null
+  },
+  {
+    "id": "1145423",
+    "title": "Selby rail crash",
+    "score": 0.015384615384615385,
+    "rank_lexical": null,
+    "rank_dense": 5
+  },
+  {
+    "id": "84194586",
+    "title": "List of rail accidents in Romania",
+    "score": 0.015151515151515152,
+    "rank_lexical": 6,
+    "rank_dense": null
+  },
+  {
+    "id": "45309097",
+    "title": "List of Washington state bridge failures",
+    "score": 0.014925373134328358,
+    "rank_lexical": 7,
+    "rank_dense": null
+  }
+]

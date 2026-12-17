@@ -1,0 +1,142 @@
+[
+  {
+    "id": "12569240",
+    "title": "Dam failure",
+    "score": 0.031024531024531024,
+    "rank_lexical": 3,
+    "rank_dense": 6
+  },
+  {
+    "id": "63478112",
+    "title": "1975 Banqiao Dam failure",
+    "score": 0.030621785881252923,
+    "rank_lexical": 9,
+    "rank_dense": 2
+  },
+  {
+    "id": "7559212",
+    "title": "1979 Machchhu dam failure",
+    "score": 0.02921395544346364,
+    "rank_lexical": 1,
+    "rank_dense": 18
+  },
+  {
+    "id": "26563338",
+    "title": "Kyzyl-Agash Dam failure",
+    "score": 0.028612012987012988,
+    "rank_lexical": 4,
+    "rank_dense": 17
+  },
+  {
+    "id": "1805595",
+    "title": "Buffalo Creek flood",
+    "score": 0.02797339593114241,
+    "rank_lexical": 12,
+    "rank_dense": 11
+  },
+  {
+    "id": "31189648",
+    "title": "Fujinuma Dam",
+    "score": 0.027783137179239824,
+    "rank_lexical": 11,
+    "rank_dense": 13
+  },
+  {
+    "id": "61201338",
+    "title": "Tiware dam failure",
+    "score": 0.027252906976744186,
+    "rank_lexical": 26,
+    "rank_dense": 4
+  },
+  {
+    "id": "48985960",
+    "title": "Johnstown flood of 1977",
+    "score": 0.02625745950554135,
+    "rank_lexical": 25,
+    "rank_dense": 9
+  },
+  {
+    "id": "59876694",
+    "title": "Tailings dam failure",
+    "score": 0.02625418060200669,
+    "rank_lexical": 5,
+    "rank_dense": 32
+  },
+  {
+    "id": "74844085",
+    "title": "Derna dam collapses",
+    "score": 0.02606951871657754,
+    "rank_lexical": 28,
+    "rank_dense": 8
+  },
+  {
+    "id": "2597726",
+    "title": "Levee breach",
+    "score": 0.025219941348973606,
+    "rank_lexical": 2,
+    "rank_dense": 50
+  },
+  {
+    "id": "31140468",
+    "title": "Gleno Dam",
+    "score": 0.0239010989010989,
+    "rank_lexical": 10,
+    "rank_dense": 44
+  },
+  {
+    "id": "4039699",
+    "title": "Baldwin Hills Dam disaster",
+    "score": 0.023698630136986303,
+    "rank_lexical": 13,
+    "rank_dense": 40
+  },
+  {
+    "id": "57979894",
+    "title": "2018 Laos dam collapse",
+    "score": 0.02318454363757495,
+    "rank_lexical": 19,
+    "rank_dense": 35
+  },
+  {
+    "id": "4402630",
+    "title": "Ka Loko Reservoir",
+    "score": 0.022704081632653063,
+    "rank_lexical": 20,
+    "rank_dense": 38
+  },
+  {
+    "id": "3573662",
+    "title": "Val di Stava dam collapse",
+    "score": 0.022399203583872575,
+    "rank_lexical": 38,
+    "rank_dense": 22
+  },
+  {
+    "id": "34883064",
+    "title": "Köprü Dam",
+    "score": 0.022214040255277366,
+    "rank_lexical": 24,
+    "rank_dense": 37
+  },
+  {
+    "id": "15306830",
+    "title": "1972 Black Hills flood",
+    "score": 0.022073984232868403,
+    "rank_lexical": 37,
+    "rank_dense": 25
+  },
+  {
+    "id": "53599509",
+    "title": "Broken Down Dam",
+    "score": 0.021572002294893863,
+    "rank_lexical": 45,
+    "rank_dense": 23
+  },
+  {
+    "id": "28142863",
+    "title": "Delhi Dam",
+    "score": 0.02125055629728527,
+    "rank_lexical": 47,
+    "rank_dense": 24
+  }
+]

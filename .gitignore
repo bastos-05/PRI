@@ -12,3 +12,5 @@ data/*.jsonl
 data/promoted_categories.csv
 data/metadata_cache.db
 data/enriched.jsonl.tmp
+*.pyc
+venv/

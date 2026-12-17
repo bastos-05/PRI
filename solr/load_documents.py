@@ -2,6 +2,7 @@ import json
 import re
 import sys
 import time
+import numpy as np
 import requests
 from pathlib import Path
 
@@ -163,6 +164,30 @@ def flatten(article):
     return doc
 
 
+def add_vectors(documents):
+    cache = Path(__file__).resolve().parent / "vectors.npz"
+    ids = [d["id"] for d in documents]
+
+    if cache.exists():
+        saved = np.load(cache, allow_pickle=False)
+        if list(saved["ids"]) == ids:
+            print("Using cached vectors")
+            for d, v in zip(documents, saved["vectors"]):
+                d["embedding"] = v.tolist()
+            return
+
+    from sentence_transformers import SentenceTransformer
+    model = SentenceTransformer("all-MiniLM-L6-v2")
+    # title + start of the article (the model truncates at ~256 tokens anyway)
+    texts = [f"{d['title']}. {d['text'][:1500]}" for d in documents]
+    vectors = model.encode(texts, batch_size=64, normalize_embeddings=True,
+                           show_progress_bar=True)
+    np.savez(cache, ids=np.array(ids), vectors=vectors)
+
+    for d, v in zip(documents, vectors):
+        d["embedding"] = v.tolist()
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
 
@@ -186,7 +211,12 @@ def main():
             if line.strip():
                 documents.append(flatten(json.loads(line)))
 
-    update_documents(documents)
+    if "--no-vectors" not in sys.argv:
+        add_vectors(documents)
+
+    BATCH = 500
+    for i in range(0, len(documents), BATCH):
+        update_documents(documents[i:i + BATCH])
 
     print("Committing documents...")
     commit_started = time.perf_counter()
