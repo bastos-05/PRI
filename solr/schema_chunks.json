@@ -1,0 +1,18 @@
+{
+  "add-field-type": [
+    {
+      "name": "embedding_vector",
+      "class": "solr.DenseVectorField",
+      "vectorDimension": 384,
+      "similarityFunction": "cosine"
+    }
+  ],
+  "add-field": [
+    {"name": "parent_id", "type": "string", "stored": true, "indexed": true, "multiValued": false},
+    {"name": "chunk_index", "type": "pint", "stored": true, "indexed": true, "multiValued": false},
+    {"name": "title", "type": "text_general", "stored": true, "indexed": true, "multiValued": false},
+    {"name": "chunk_text", "type": "text_general", "stored": true, "indexed": false, "multiValued": false},
+    {"name": "year", "type": "pint", "stored": true, "indexed": true, "multiValued": true},
+    {"name": "embedding", "type": "embedding_vector", "indexed": true, "stored": true, "multiValued": false}
+  ]
+}
