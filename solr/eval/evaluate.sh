@@ -7,11 +7,19 @@ set -euo pipefail
 # Usage: ./evaluate.sh <queries_dir> <qrels_dir> [collection] [--plot]
 #   e.g. ./evaluate.sh config/queries_a config/qrels
 #        ./evaluate.sh config/queries_b config/qrels pri --plot
+#        bash solr/eval/evaluate.sh --final  (from the repository root)
 #
 # Differences from the tutorial: trec_eval_py.py (pytrec_eval) replaces the compiled
 # trec_eval binary, and the plot is only shown with --plot.
+if [[ "${1:-}" == "--final" ]]; then
+  SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+  shift
+  exec "${PYTHON:-python3}" "$SCRIPT_DIR/scripts/evaluate_final.py" "$@"
+fi
+
 if [[ $# -lt 2 ]]; then
   echo "Usage: $0 <queries_dir> <qrels_dir> [collection] [--plot]" >&2
+  echo "       $0 --final [--runs-dir DIR] [--qrels FILE] [--output DIR]" >&2
   exit 1
 fi
 

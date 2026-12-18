@@ -42,29 +42,37 @@ def read_run(path):
     return run
 
 
+def evaluate_ranked(rels, ranked, *, require_judged=False):
+    """Evaluate ordered documents against the complete relevance pool.
+
+    The legacy CLI retains TREC's unjudged-as-zero convention. Final evaluation
+    requires complete judgments and never silently maps an unknown document to N.
+    """
+    if require_judged and any(d not in rels for d in ranked):
+        raise ValueError("Cannot evaluate a ranking containing unjudged documents")
+    n_rel = sum(1 for r in rels.values() if r > 0)
+    hits, ap, rr, pts = 0, 0.0, 0.0, []
+    for i, d in enumerate(ranked, 1):
+        if rels.get(d, 0) > 0:
+            hits += 1
+            ap += hits / i
+            rr = rr or 1.0 / i
+            if n_rel:
+                pts.append((hits / n_rel, hits / i))
+    m = {"map": ap / n_rel if n_rel else 0.0, "recip_rank": rr,
+         "recall_20": sum(rels.get(d, 0) > 0 for d in ranked[:20]) / n_rel if n_rel else 0.0}
+    for k in (5, 10, 20):
+        m[f"P_{k}"] = sum(1 for d in ranked[:k] if rels.get(d, 0) > 0) / k
+    for r in RECALL_LEVELS:
+        m[f"iprec_at_recall_{r}"] = max((p for rec, p in pts if rec >= float(r) - 1e-12), default=0.0)
+    return m
+
+
 def eval_py(qrels, run):
-    per_query = {}
-    for q, docs in run.items():
-        if q not in qrels:
-            continue
-        rels = qrels[q]
-        n_rel = sum(1 for r in rels.values() if r > 0)
-        ranked = [d for d, _ in sorted(docs.items(), key=lambda x: (-x[1], x[0]))]
-        hits, ap, rr, pts = 0, 0.0, 0.0, []
-        for i, d in enumerate(ranked, 1):
-            if rels.get(d, 0) > 0:
-                hits += 1
-                ap += hits / i
-                rr = rr or 1.0 / i
-                if n_rel:
-                    pts.append((hits / n_rel, hits / i))
-        m = {"map": ap / n_rel if n_rel else 0.0, "recip_rank": rr}
-        for k in (5, 10, 20):
-            m[f"P_{k}"] = sum(1 for d in ranked[:k] if rels.get(d, 0) > 0) / k
-        for r in RECALL_LEVELS:
-            m[f"iprec_at_recall_{r}"] = max((p for rec, p in pts if rec >= float(r) - 1e-12), default=0.0)
-        per_query[q] = m
-    return per_query
+    return {
+        q: evaluate_ranked(qrels[q], [d for d, _ in sorted(docs.items(), key=lambda x: (-x[1], x[0]))])
+        for q, docs in run.items() if q in qrels
+    }
 
 
 def main(qrels_path, run_path):

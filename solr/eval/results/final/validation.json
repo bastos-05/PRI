@@ -1,0 +1,95 @@
+{
+  "status": "PASS",
+  "evaluation_depth": 20,
+  "configurations": [
+    "A",
+    "B",
+    "C",
+    "D1",
+    "D2",
+    "D3"
+  ],
+  "queries": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "retrieval_depths": {
+    "A": {
+      "1": 20,
+      "2": 20,
+      "3": 20,
+      "4": 20,
+      "5": 20
+    },
+    "B": {
+      "1": 20,
+      "2": 20,
+      "3": 20,
+      "4": 20,
+      "5": 20
+    },
+    "C": {
+      "1": 20,
+      "2": 20,
+      "3": 20,
+      "4": 20,
+      "5": 20
+    },
+    "D1": {
+      "1": 20,
+      "2": 20,
+      "3": 20,
+      "4": 20,
+      "5": 20
+    },
+    "D2": {
+      "1": 20,
+      "2": 20,
+      "3": 20,
+      "4": 20,
+      "5": 20
+    },
+    "D3": {
+      "1": 20,
+      "2": 20,
+      "3": 20,
+      "4": 20,
+      "5": 20
+    }
+  },
+  "judged_pairs": 303,
+  "pool_relevant_per_query": {
+    "1": 22,
+    "2": 56,
+    "3": 10,
+    "4": 52,
+    "5": 41
+  },
+  "unjudged_occurrences": 0,
+  "unjudged_top20_occurrences": 0,
+  "reference_ranks_checked": 600,
+  "historical_metric_values_checked": 612,
+  "pytrec_eval_values_checked": 0,
+  "pytrec_eval_available": false,
+  "errors": [],
+  "warnings": [],
+  "inputs_sha256": {
+    "/home/pb/Projects/FEUP/PRI/PRI/solr/eval/runs/final/A.trec": "8be3438e468cd84e69c11fdfbb9cace6c6d297b09f34a95c2fedf1a341210b8d",
+    "/home/pb/Projects/FEUP/PRI/PRI/solr/eval/runs/final/B.trec": "fa229998c4f925751a118f3798036eae4d1e9c1caa445f5c820d7168b5ded9e4",
+    "/home/pb/Projects/FEUP/PRI/PRI/solr/eval/runs/final/C.trec": "92038a59bffda6bb1a26aef386f958af24f75ca21f2a41663c97e35c16d2382a",
+    "/home/pb/Projects/FEUP/PRI/PRI/solr/eval/runs/final/D1.trec": "a5a704068e8fd08a90113c5aced641a044f83bc7d181e27918be2c5cab6805a4",
+    "/home/pb/Projects/FEUP/PRI/PRI/solr/eval/runs/final/D2.trec": "86de19fb10785957d7eccde1ed2dd3fb0224f033fc81ad8205a294f7cfb77a02",
+    "/home/pb/Projects/FEUP/PRI/PRI/solr/eval/runs/final/D3.trec": "3f1a4d425c0004f493d303afe111dde8f90dadc72637e6d2ae217185fc931b19",
+    "/home/pb/Projects/FEUP/PRI/PRI/solr/eval/runs/final/qrels.txt": "028542a6ee96e4b819ee9dce7abc8f2f53732aa790591915f1a248901e368701",
+    "/home/pb/Projects/FEUP/PRI/PRI/solr/eval/judgments_reranking_reviewed.csv": "a8395ed00049b4d2440d49397b9fbad06c7e7203c7fe19fb93b3547aa716d4eb",
+    "/home/pb/Projects/FEUP/PRI/PRI/solr/eval/runs/final/A.metrics.txt": "fbb393d0cd2e33b45af8ed9e32bdb4a32d3718c8b4aacce90346f817915542b9",
+    "/home/pb/Projects/FEUP/PRI/PRI/solr/eval/runs/final/B.metrics.txt": "1177e3f32069fa1d755c4cef8d268b7f4e01bb9dc375a20e9bb65c4fbe5ae2f8",
+    "/home/pb/Projects/FEUP/PRI/PRI/solr/eval/runs/final/C.metrics.txt": "979a40b4bcb67dba9705be155dba9849caecc3f01b95c5134f80d48ff0982d55",
+    "/home/pb/Projects/FEUP/PRI/PRI/solr/eval/runs/final/D1.metrics.txt": "d9c822a238a44d8c0f1a7c3d1f2618f925ef800ba9d5b15ab904eb765fd8a594",
+    "/home/pb/Projects/FEUP/PRI/PRI/solr/eval/runs/final/D2.metrics.txt": "0f2ed3137dd9812b10030b2d754dfaae740c6fe749a3d45dcefd7b119e589c80",
+    "/home/pb/Projects/FEUP/PRI/PRI/solr/eval/runs/final/D3.metrics.txt": "ecb8c68ba196b89069dfa9afb617ba7940130df29d22cd42dbce322136612e7e"
+  }
+}
