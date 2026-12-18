@@ -1,20 +1,3 @@
-"""Run multi-vector passage retrieval against the `pri_chunks` Solr core.
-
-Encodes the 5 natural-language evaluation queries with `all-MiniLM-L6-v2`
-(matching Setup C), retrieves the top-K passages via Solr kNN (with the Q3
-year filter), and aggregates passage scores per article (`parent_id`) under
-three variants for ablation:
-  - MV1 (MaxP):      maximum passage score
-  - MV2 (Top3Mean):  mean of up to the top 3 passage scores
-  - MV3 (MeanAll):   mean of all retrieved passage scores for the article
-
-Saves JSON runs (matching `runs/cross_encoder/*.json`) and TREC run files
-(`*.trec`) to `solr/eval/runs/multi_vector/`.
-
-Usage:
-    python solr/multivector_run.py
-    python solr/multivector_run.py --top-k 400 --limit 20
-"""
 import argparse
 import json
 from collections import defaultdict

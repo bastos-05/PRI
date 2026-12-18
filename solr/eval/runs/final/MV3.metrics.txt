@@ -68,7 +68,7 @@ map                     	4	0.1155
 recip_rank              	4	0.5000
 11pt_avg                	5	0.0909
 P_10                    	5	0.2000
-P_20                    	5	0.1000
+P_20                    	5	0.1500
 P_5                     	5	0.4000
 iprec_at_recall_0.00    	5	1.0000
 iprec_at_recall_0.10    	5	0.0000
@@ -81,11 +81,11 @@ iprec_at_recall_0.70    	5	0.0000
 iprec_at_recall_0.80    	5	0.0000
 iprec_at_recall_0.90    	5	0.0000
 iprec_at_recall_1.00    	5	0.0000
-map                     	5	0.0357
+map                     	5	0.0395
 recip_rank              	5	1.0000
 11pt_avg                	all	0.2210
 P_10                    	all	0.3400
-P_20                    	all	0.3400
+P_20                    	all	0.3500
 P_5                     	all	0.4800
 iprec_at_recall_0.00    	all	0.6967
 iprec_at_recall_0.10    	all	0.4608
@@ -98,5 +98,5 @@ iprec_at_recall_0.70    	all	0.1000
 iprec_at_recall_0.80    	all	0.0000
 iprec_at_recall_0.90    	all	0.0000
 iprec_at_recall_1.00    	all	0.0000
-map                     	all	0.1845
+map                     	all	0.1853
 recip_rank              	all	0.6067

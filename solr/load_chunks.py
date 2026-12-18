@@ -1,13 +1,3 @@
-"""Index passage-level (multi-vector) embeddings into the `pri_chunks` Solr core.
-
-Uses the exact same model and chunking parameters as `load_embeddings.py`
-(all-MiniLM-L6-v2, 192 tokens, overlap 32, 32-token title prefix), but stores
-each passage as its own document in `pri_chunks` instead of averaging chunks.
-
-Usage:
-    python solr/load_chunks.py --limit 200
-    python solr/load_chunks.py --all
-"""
 import argparse
 import time
 from pathlib import Path
