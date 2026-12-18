@@ -1,32 +1,39 @@
-"""Run setups C (dense only) and D (hybrid: lexical B + dense, fused with RRF).
+"""Setup E: hybrid retrieval = Reciprocal Rank Fusion (RRF) of lexical setup B and dense retrieval.
 
-The queries, filters and the lexical configuration are read from the same JSON files
-as the other setups (solr/eval/config/queries_b), so every setup answers exactly the
-same information needs.
+Lexical side : the Boolean + synonym query of solr/eval/config/queries_b (Configuration B).
+Dense side   : kNN on the `embedding` field, with the NATURAL-LANGUAGE query of
+               solr/eval/config/queries_a (same input as the semantic Configuration C).
+Fusion       : score(d) = sum over rankings of  w / (k + rank(d)),  k = 60.
 
-Setup C: kNN search on the `embedding` field (all-MiniLM-L6-v2), same filter as B.
-Setup D: Reciprocal Rank Fusion of the top DEPTH results of setup B and setup C.
+The top DEPTH documents of each side are fused and the top ROWS documents are kept.
+Results are printed and written to solr/eval/runs/<name>/<query id>.json (default name: E),
+which solr/judgements.py then pools as a new setup.
 
-Results are printed and also written to solr/eval/runs/<SETUP>/<query id>.json.
+IMPORTANT: the query embeddings must come from the same model AND the same document-vector
+recipe as Configuration C (all-MiniLM-L6-v2, chunked + mean-pooled + L2-normalised). If the index
+holds other vectors, the dense side of E will not match Configuration C.
 
-Usage: python solr/hybrid_run.py [rows]
+Usage: python solr/hybrid_run.py [rows] [--name E] [--w-dense 1.0] [--w-lex 1.0] [--depth 50] [--k 60]
 """
+import argparse
 import json
-import re
-import sys
 import urllib.request
 from pathlib import Path
 
 from sentence_transformers import SentenceTransformer
 
 CORE = "http://127.0.0.1:8983/solr/pri/select"
-ROWS = int(sys.argv[1]) if len(sys.argv) > 1 else 20
 CONFIG = Path(__file__).parent / "eval" / "config"
 RUNS = Path(__file__).parent / "eval" / "runs"
 
-LEXICAL_DIR = CONFIG / "queries_b"   # lexical side of the hybrid
-DEPTH = 50                           # candidates taken from each side before fusion
-RRF_K = 60                           # standard RRF constant
+parser = argparse.ArgumentParser()
+parser.add_argument("rows", nargs="?", type=int, default=20)
+parser.add_argument("--name", default="E")
+parser.add_argument("--w-dense", type=float, default=1.0)
+parser.add_argument("--w-lex", type=float, default=1.0)
+parser.add_argument("--depth", type=int, default=50)
+parser.add_argument("--k", type=int, default=60)
+args = parser.parse_args()
 
 
 def solr(body):
@@ -37,81 +44,60 @@ def solr(body):
         return json.load(response)["response"]
 
 
-def embedding_text(query):
-    """Strip Solr syntax (AND/OR/NOT, quotes, brackets, ~ and ^) before embedding."""
-    text = re.sub(r"\b(AND|OR|NOT)\b", " ", query)
-    text = re.sub(r'[()"~^+\-]', " ", text)
-    return re.sub(r"\s+", " ", text).strip()
-
-
 def lexical_search(body):
     body = dict(body)
-    body["limit"] = DEPTH
+    body["limit"] = args.depth
     body["fields"] = "id, title, score"
     return solr(body)["docs"]
 
 
-def dense_search(body, model):
-    vector = model.encode(embedding_text(body["query"]), normalize_embeddings=True).tolist()
-    dense_body = {
-        "query": f"{{!knn f=embedding topK={DEPTH}}}{json.dumps(vector)}",
+def dense_search(text, flt, model):
+    vector = model.encode(text, normalize_embeddings=True).tolist()
+    body = {
+        "query": f"{{!knn f=embedding topK={args.depth}}}{json.dumps(vector)}",
         "fields": "id, title, score",
-        "limit": DEPTH,
+        "limit": args.depth,
     }
-    if body.get("filter"):
-        dense_body["filter"] = body["filter"]  # applied as a pre-filter on the kNN search
-    return solr(dense_body)["docs"]
+    if flt:
+        body["filter"] = flt  # pre-filter, same temporal constraint as the lexical side
+    return solr(body)["docs"]
 
 
 def rrf(lexical, dense):
     fused = {}
-    for name, ranking in (("lexical", lexical), ("dense", dense)):
+    for name, ranking, weight in (("lexical", lexical, args.w_lex), ("dense", dense, args.w_dense)):
         for rank, doc in enumerate(ranking, 1):
             entry = fused.setdefault(
                 doc["id"],
                 {"id": doc["id"], "title": doc["title"], "score": 0.0,
                  "rank_lexical": None, "rank_dense": None},
             )
-            entry["score"] += 1.0 / (RRF_K + rank)
+            entry["score"] += weight / (args.k + rank)
             entry[f"rank_{name}"] = rank
     return sorted(fused.values(), key=lambda d: -d["score"])
 
 
-def save(setup, query_id, docs):
-    folder = RUNS / setup
-    folder.mkdir(parents=True, exist_ok=True)
-    (folder / f"{query_id}.json").write_text(
-        json.dumps(docs, indent=2, ensure_ascii=False), encoding="utf-8"
-    )
-
-
-def show(query_id, setup, query, docs):
-    print(f"\n{query_id} | setup {setup} | {query}")
-    for rank, doc in enumerate(docs[:ROWS], 1):
-        extra = ""
-        if "rank_lexical" in doc:
-            extra = f"  [B: {doc['rank_lexical']}, C: {doc['rank_dense']}]"
-        print(f"  {rank:2}. {doc['title']}  [id {doc['id']}]  ({doc['score']:.4f}){extra}")
-
-
 def main():
     model = SentenceTransformer("all-MiniLM-L6-v2")
+    out = RUNS / args.name
+    out.mkdir(parents=True, exist_ok=True)
 
-    for query_file in sorted(LEXICAL_DIR.glob("*.json")):
-        query_id = query_file.stem
-        body = json.loads(query_file.read_text(encoding="utf-8"))
+    for lex_file in sorted((CONFIG / "queries_b").glob("*.json")):
+        qid = lex_file.stem
+        lex_body = json.loads(lex_file.read_text(encoding="utf-8"))
+        nl_file = CONFIG / "queries_a" / f"{qid}.json"
+        nl_text = json.loads(nl_file.read_text(encoding="utf-8"))["query"] if nl_file.exists() else lex_body["query"]
 
-        lexical = lexical_search(body)
-        dense = dense_search(body, model)
-        hybrid = rrf(lexical, dense)
+        lexical = lexical_search(lex_body)
+        dense = dense_search(nl_text, lex_body.get("filter"), model)
+        hybrid = rrf(lexical, dense)[: args.rows]
 
-        dense_docs = [{"id": d["id"], "title": d["title"], "score": d["score"]} for d in dense]
+        (out / f"{qid}.json").write_text(json.dumps(hybrid, indent=2, ensure_ascii=False), encoding="utf-8")
 
-        save("C", query_id, dense_docs[:ROWS])
-        save("D", query_id, hybrid[:ROWS])
-
-        show(query_id, "C", body["query"], dense_docs)
-        show(query_id, "D", body["query"], hybrid)
+        print(f"\n{qid} | setup {args.name} | dense input: {nl_text}")
+        for rank, d in enumerate(hybrid, 1):
+            print(f"  {rank:2}. {d['title']}  [id {d['id']}]  ({d['score']:.4f})  "
+                  f"[B: {d['rank_lexical']}, C: {d['rank_dense']}]")
 
 
 if __name__ == "__main__":
